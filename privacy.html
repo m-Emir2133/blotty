@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blotty Privacy Policy</title><meta name="description" content="What Blotty does with your notes, and what it does not."><link rel="icon" href="icon.png"><style>@font-face{font-family:Hand;src:url(caveat.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--paper:#f6f4ee;--sheet:#fffefa;--ink:#1f2a5c;--dot:#1f2a5c26;--rule:#1f2a5c26;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--paper:#151829;--sheet:#1e2238;--ink:#e9e6da;--dot:#e9e6da24;--rule:#e9e6da2e}}
+*{box-sizing:border-box}
+body{margin:0;padding:22px clamp(14px,4vw,40px) 60px;background:var(--paper) radial-gradient(var(--dot) 1.1px,transparent 1.3px) 0 0/26px 26px;color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:break-word}
+nav{max-width:800px;margin:0 auto 22px;display:flex;justify-content:space-between;align-items:center}
+nav a{padding:10px 0}nav a:first-child{font:700 34px/1 Hand,cursive;text-decoration:none}
+main{max-width:800px;margin:auto;background:var(--sheet);border-radius:14px;padding:clamp(24px,6vw,64px);box-shadow:0 22px 50px -26px #0b103055}
+h1,h2{font-family:Hand,cursive;line-height:1.05;text-wrap:balance}h1{font-size:clamp(46px,8vw,68px);margin:0 0 18px}h2{font-size:36px;margin:44px 0 10px}
+a{color:inherit;text-underline-offset:.2em}code{font-size:.9em}li{margin:7px 0}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+:focus-visible{outline:3px solid #d23f3f;outline-offset:3px}</style></head><body>
+<nav><a href="./">Blotty</a><a href="gizlilik.html" hreflang="tr" lang="tr">Türkçe</a></nav>
+<main>
+<h1>Blotty Privacy Policy</h1>
+<p>Last updated: 29 December 2026</p>
+<p>Blotty is a handwriting notes app. There is no Blotty account; the app does not
+identify you and shows no ads. The developer collects no data about you. The only
+outside services the app uses belong to Google and are described below.</p>
+<h2>Use of the internet</h2>
+<p>Blotty uses the internet for two things.</p>
+<p><strong>1. Handwriting recognition (Google ML Kit).</strong> The recognition model is downloaded
+to the device once, when you first use the feature (or tap "Download" in Settings).
+After that, recognition runs <strong>entirely on the device</strong>: what you write and the
+recognized text are not sent to Google or to the developer.</p>
+<p>ML Kit may send Google technical information for error detection and usage
+statistics: device model and system version, app name and version, an installation
+identifier that is not meant to identify you, the selected language, processing
+time, size of the data and error codes. The content of your notes is not part of it.
+Details: <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>.</p>
+<p><strong>2. Google Drive backup, only if you connect it.</strong> This feature is off at first.
+If you connect your own Google account in Settings, your backups (drawings,
+pictures, PDF pages, sound recordings, text) and, if you wish, PDFs of your
+notebooks are sent to <strong>your own Drive</strong>, directly from your device over an
+encrypted connection. The developer has no server and cannot access these files.
+Unless you turn it off, your typed notes are also kept in sync, through your own
+Drive, between the devices on which you connect the same Google account.</p>
+<ul><li>The app can only see the files <strong>it created</strong> in Drive (the <code>drive.file</code>
+  permission); it cannot access your other files.</li><li>It never sees your Google password. The access key Google gives is stored
+  encrypted on the device and is not sent anywhere else.</li><li>This access is used only for backup, restore and note sync; it is not used for
+  ads, analytics or training artificial intelligence, and is not shared with anyone.</li><li>You can remove the access at any time with "Disconnect" or in the security
+  settings of your Google account. The files in Drive stay yours; you can delete
+  them whenever you like.</li></ul>
+<p>If you do not connect Drive, your notes are not sent over the internet. Files sent
+to Drive are also covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>Your data</h2>
+<p>The following is kept on your device (and in your Drive backup if you connected it):</p>
+<ul><li>Your notebooks, pages and drawings</li><li>PDFs you import and pictures you add to pages</li><li>Voice memos you record onto pages</li><li>Text extracted from imported PDFs, used for search</li><li>Your tool preferences, tasks and study statistics</li></ul>
+<h2>Backups</h2>
+<ul><li><strong>Automatic backup:</strong> Made as often as you choose (Settings → Backup), in the
+  app's own storage.</li><li><strong>Copy in the Documents folder:</strong> If "Save to the Documents folder too" is on
+  (the default), a copy of the automatic backup is written to <strong>Documents/Blotty</strong>
+  on your device. This copy stays on your device even if the app is removed; you
+  can view, move or delete it with a file manager. You can turn it off in Settings.</li><li><strong>Manual backup, PDF and PNG export:</strong> The file is written where you choose, and
+  you decide what happens to it.</li></ul>
+<p>The app deliberately does not use Google Auto Backup; your notes are not copied to
+the cloud unless you connect Drive.</p>
+<h2>Permissions and why they are needed</h2>
+<table><tr><th>Permission</th><th>What it is for</th></tr><tr><td>Internet</td><td>Handwriting recognition service; Drive backup if you connect it (see above)</td></tr><tr><td>Network state</td><td>For the "Send backups over Wi-Fi only" setting</td></tr><tr><td>Microphone</td><td>Recording a voice memo onto a page; asked for only when you start recording</td></tr></table>
+<p>Pictures are added with the system photo picker: the app does not ask for access to
+your gallery and sees only the picture you choose.</p>
+<h2>Deleting your data</h2>
+<p>You can delete notebooks and pages in the app. Removing the app deletes its data
+from the device; you can delete the backup copies in the Documents/Blotty folder
+separately with a file manager. If you connected Drive, you can delete the
+<strong>Blotty</strong> folder there from Drive. The developer holds no data of yours.</p>
+<h2>Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect data
+from children.</p>
+<h2>Contact</h2>
+<p>For questions: <a href="mailto:emirelif3321@gmail.com">emirelif3321@gmail.com</a></p>
+</main>
+</body></html>
